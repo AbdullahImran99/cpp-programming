@@ -1,0 +1,20 @@
+# Compiled executable files
+*.exe
+*.out
+a.out
+
+# Linux executables generated without extensions
+/C++ Fundamentals/constants
+/C++ Fundamentals/DataTypes
+/C++ Fundamentals/helloworld
+/C++ Fundamentals/inputOutput
+/Operators/arithmaticOper
+
+# Object files
+*.o
+
+# Temporary files
+*.tmp
+
+# VS Code settings
+.vscode/
